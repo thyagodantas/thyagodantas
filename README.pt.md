@@ -18,7 +18,7 @@ Planejo e construo sistemas web de ponta a ponta, da API e do banco de dados at�
 A maior parte do que construí para empresas está em repositórios privados.
 
 - **[OpenBot](https://openbotai.app):** SaaS de atendimento e vendas por WhatsApp e Instagram, com classificação de leads por IA. Construí a maior parte do produto.
-- **[OpenCalendar](https://opencalendar.com.br)** e **[StoreAI](https://storeai.com.br):** plataformas web em PHP e MySQL.
+- **[OpenCalendar](https://opencalendar.com.br)** e **StoreAI:** plataformas web em PHP e MySQL.
 - **[Biblingo](https://biblingo.com):** plataforma de ensino de idiomas. Fiz parte da equipe, com C# e .NET.
 
 ## Ferramentas

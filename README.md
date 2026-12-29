@@ -18,7 +18,7 @@ I design and build web systems end to end, from the API and the database to the 
 Most of what I have built for companies is in private repositories.
 
 - **[OpenBot](https://openbotai.app):** SaaS for customer service and sales over WhatsApp and Instagram, with AI lead scoring. I built most of the product.
-- **[OpenCalendar](https://opencalendar.com.br)** and **[StoreAI](https://storeai.com.br):** web platforms in PHP and MySQL.
+- **[OpenCalendar](https://opencalendar.com.br)** and **StoreAI:** web platforms in PHP and MySQL.
 - **[Biblingo](https://biblingo.com):** language learning platform. I was part of the team, working with C# and .NET.
 
 ## Tools
